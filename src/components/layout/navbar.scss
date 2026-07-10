@@ -9,9 +9,15 @@
 .navbar
 {
   display: flex;
+  justify-content: center;
 
   &-links
   {
     display: flex;
+
+    & li
+    {
+      padding: 0 var.$spacing-10px;
+    }
   }
 }
