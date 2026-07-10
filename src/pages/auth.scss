@@ -1,0 +1,26 @@
+@use '../styles/variables' as var;
+
+.auth
+{
+  display: flex;
+  flex-direction: column;
+
+  &-container
+  {
+    max-width: 450px;
+    margin: 5rem auto 0 auto;
+    padding: 1rem;
+    border: 1px solid var.$color-primary;
+  }
+
+  &-heading
+  {
+    text-align: center;
+  }
+
+  &-form
+  {
+    display: flex;
+    flex-direction: column;
+  }
+}

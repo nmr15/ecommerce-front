@@ -1,4 +1,5 @@
 import { useContext } from 'react';
+import { Link } from 'react-router-dom';
 import { ConsoleContext } from '../../context/ConsoleContext'
 import './navbar.scss'
 
@@ -16,9 +17,18 @@ const Navbar = () =>
         <div className="header-logo">
           <a href="#">Logo</a>
         </div>
+        <div className="header-links">
+          <li>
+            <Link to="/login">Login</Link>
+          </li>
+          <li>
+            <Link to="/register">Register</Link>
+          </li>
+        </div>
       </header>
       <nav className="navbar">
         <ul className="navbar-links">
+          <li><Link to="/">Home</Link></li>
           {data.map((console) =>(
             <li key={console._id}><a href="#">{console.name}</a></li>
           ))}

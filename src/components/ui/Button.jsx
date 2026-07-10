@@ -1,9 +1,9 @@
 import "./button.scss";
 
-const Button = ({ variant }) => {
+const Button = ({ variant, text }) => {
   return (
     <>
-      <button className={`btn btn-${variant}`}>Button</button>
+      <button className={`btn btn-${variant}`}>{text}</button>
     </>
   );
 };

@@ -1,6 +1,6 @@
 import './input.scss'
 
-const Input = ({ type, name, value, onChange, labelFor, label }) => 
+const Input = ({ type, name, value, placeholder, onChange, labelFor, label }) => 
 {
   return (
     <>
@@ -9,6 +9,7 @@ const Input = ({ type, name, value, onChange, labelFor, label }) =>
         type={type}
         name={name}
         value={value}
+        placeholder={placeholder}
         onChange={onChange}
         className="input"
       />
