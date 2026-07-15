@@ -1,10 +1,15 @@
-import React from 'react'
+import { DashboardHeader, DashboardSidebar } from "../../components/importComponents";
+import './dashboard.scss';
 
-const Dashboard = () => {
+const Dashboard = () => 
+{
   return (
-    <div>
-      
-    </div>
+    <>
+      <DashboardHeader />
+      <div className="dashboard-container">
+        <DashboardSidebar />
+      </div>
+    </>
   )
 }
 

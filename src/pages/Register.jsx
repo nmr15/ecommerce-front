@@ -1,5 +1,5 @@
 import { useState } from "react"
-import { Input } from '../components/importComponents'
+import { Button, Input } from '../components/importComponents'
 import axios from 'axios'
 
 const Register = () => 
@@ -41,15 +41,20 @@ const Register = () =>
 
   return (
     <>
-      <div>
-        <h2>Register</h2>
-        <form className="form" onSubmit={formSubmit}>
-          {/* <Input type={"text"} name={"username"} value={username} onChange={changeHandler} />
-          <Input type={"password"} name={"password"} value={password} onChange={changeHandler} />
-          <Input type={"email"} name={"email"} value={email} onChange={changeHandler} /> */}
-          <button type="submit">Register</button>
-        </form>
-        <p>{message}</p>
+      <div className="auth-container">
+        <div className="auth">
+          <div className="auth-heading">
+            <h2>Register</h2>
+          </div>
+          <form className="auth-form">
+            <Input type={"text"} name={"firstName"} value={firstName} placeholder={"First name"} />
+            <Input type={"text"} name={"lastName"} value={lastName} placeholder={"Last name"} />
+            <Input type={"password"} name={"password"} value={password} placeholder={"Password"} />
+            <Input type={"email"} name={"email"} value={email} placeholder={"Email address"} />
+            <Input type={"number"} name={"phone"} value={phone} placeholder={"Phone No."} />
+            <Button variant={"accent"} text={"Submit"} />
+          </form>
+        </div>
       </div>
     </>
   )

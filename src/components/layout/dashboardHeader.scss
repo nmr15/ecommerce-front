@@ -1,0 +1,14 @@
+@use '../../styles/variables' as var;
+
+.admin-header
+{
+  width: 100vw;
+  height: 70px;
+  padding: 0 30px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  position: fixed;
+  z-index: 100;
+  background-color: var.$color-primary;
+}
