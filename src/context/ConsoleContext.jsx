@@ -44,3 +44,5 @@ export const ConsoleProvider = ({ children }) =>
     </ConsoleContext.Provider>
   )
 }
+
+export const useConsoles = () => useContext(ConsoleContext);

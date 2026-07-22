@@ -8,7 +8,7 @@ function App()
 {
   return (
     <>
-      {/* <Navbar /> */}
+      <Navbar />
       <main>
       <Routes>
         <Route path='/' element={<Home />} />
@@ -17,7 +17,7 @@ function App()
         <Route path='/dashboard' element={<Dashboard />} />
       </Routes>
       </main>
-      {/* <Footer /> */}
+      <Footer />
     </>
   )
 }

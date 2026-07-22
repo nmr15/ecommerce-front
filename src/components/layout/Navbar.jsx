@@ -1,15 +1,15 @@
 import { useContext } from 'react';
 import { Link } from 'react-router-dom';
-import { ConsoleContext } from '../../context/ConsoleContext'
+import { ConsoleContext, useConsoles } from '../../context/ConsoleContext'
 import './navbar.scss'
 
 const Navbar = () => 
 {
-  // const { data: consoles, loading: consolesLoading, error: consolesError } = useConsoles();
-  const { data, loading, error } = useContext(ConsoleContext)
+  const { data: consoles, loading: consolesLoading, error: consolesError } = useConsoles();
+  // const { data, loading, error } = useContext(ConsoleContext)
 
-  if (loading) return <p>Loading data from backend</p>;
-  if (error) return <p>Error: (error)</p>;
+  if (consolesLoading) return <p>Loading data from backend</p>;
+  if (consolesError) return <p>Error: (error)</p>;
 
   return (
     <>
@@ -29,7 +29,7 @@ const Navbar = () =>
       <nav className="navbar">
         <ul className="navbar-links">
           <li><Link to="/">Home</Link></li>
-          {data.map((console) =>(
+          {consoles.map((console) =>(
             <li key={console._id}><a href="#">{console.name}</a></li>
           ))}
           {/* <li><a href="#">Home</a></li>
