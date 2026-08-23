@@ -47,11 +47,11 @@ const Register = () =>
             <h2>Register</h2>
           </div>
           <form className="auth-form">
-            <Input type={"text"} name={"firstName"} value={firstName} placeholder={"First name"} />
-            <Input type={"text"} name={"lastName"} value={lastName} placeholder={"Last name"} />
-            <Input type={"password"} name={"password"} value={password} placeholder={"Password"} />
-            <Input type={"email"} name={"email"} value={email} placeholder={"Email address"} />
-            <Input type={"number"} name={"phone"} value={phone} placeholder={"Phone No."} />
+            <Input type={"text"} name={"firstName"} value={"firstName"}  placeholder={"First name"} />
+            <Input type={"text"} name={"lastName"} value={"lastName"}  placeholder={"Last name"} />
+            <Input type={"password"} name={"password"} value={"password"}  placeholder={"Password"} />
+            <Input type={"email"} name={"email"} value={"email"}  placeholder={"Email address"} />
+            <Input type={"number"} name={"phone"} value={"phone"}  placeholder={"Phone No."} />
             <Button variant={"accent"} text={"Submit"} />
           </form>
         </div>
